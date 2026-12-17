@@ -1,0 +1,10 @@
+period,department,opening_headcount,hires,exits,scheduled_days,absence_days
+2026-01,Engineering,40,4,1,840,21
+2026-01,Data,20,2,0,420,8
+2026-01,People,12,1,1,252,10
+2026-02,Engineering,43,3,2,860,25
+2026-02,Data,22,1,1,440,6
+2026-02,People,12,0,1,240,12
+2026-03,Engineering,44,1,1,968,18
+2026-03,Data,22,3,0,484,9
+2026-03,People,11,1,0,242,7

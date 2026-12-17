@@ -1,0 +1,146 @@
+[
+  {
+    "period": "2026-01",
+    "overall": {
+      "opening_headcount": 72,
+      "hires": 7,
+      "exits": 2,
+      "scheduled_days": 1512,
+      "absence_days": 39,
+      "closing_headcount": 77,
+      "turnover_pct": 2.68,
+      "absence_pct": 2.58
+    },
+    "departments": [
+      {
+        "department": "Data",
+        "opening_headcount": 20,
+        "hires": 2,
+        "exits": 0,
+        "scheduled_days": 420,
+        "absence_days": 8,
+        "closing_headcount": 22,
+        "turnover_pct": 0.0,
+        "absence_pct": 1.9
+      },
+      {
+        "department": "Engineering",
+        "opening_headcount": 40,
+        "hires": 4,
+        "exits": 1,
+        "scheduled_days": 840,
+        "absence_days": 21,
+        "closing_headcount": 43,
+        "turnover_pct": 2.41,
+        "absence_pct": 2.5
+      },
+      {
+        "department": "People",
+        "opening_headcount": 12,
+        "hires": 1,
+        "exits": 1,
+        "scheduled_days": 252,
+        "absence_days": 10,
+        "closing_headcount": 12,
+        "turnover_pct": 8.33,
+        "absence_pct": 3.97
+      }
+    ]
+  },
+  {
+    "period": "2026-02",
+    "overall": {
+      "opening_headcount": 77,
+      "hires": 4,
+      "exits": 4,
+      "scheduled_days": 1540,
+      "absence_days": 43,
+      "closing_headcount": 77,
+      "turnover_pct": 5.19,
+      "absence_pct": 2.79
+    },
+    "departments": [
+      {
+        "department": "Data",
+        "opening_headcount": 22,
+        "hires": 1,
+        "exits": 1,
+        "scheduled_days": 440,
+        "absence_days": 6,
+        "closing_headcount": 22,
+        "turnover_pct": 4.55,
+        "absence_pct": 1.36
+      },
+      {
+        "department": "Engineering",
+        "opening_headcount": 43,
+        "hires": 3,
+        "exits": 2,
+        "scheduled_days": 860,
+        "absence_days": 25,
+        "closing_headcount": 44,
+        "turnover_pct": 4.6,
+        "absence_pct": 2.91
+      },
+      {
+        "department": "People",
+        "opening_headcount": 12,
+        "hires": 0,
+        "exits": 1,
+        "scheduled_days": 240,
+        "absence_days": 12,
+        "closing_headcount": 11,
+        "turnover_pct": 8.7,
+        "absence_pct": 5.0
+      }
+    ]
+  },
+  {
+    "period": "2026-03",
+    "overall": {
+      "opening_headcount": 77,
+      "hires": 5,
+      "exits": 1,
+      "scheduled_days": 1694,
+      "absence_days": 34,
+      "closing_headcount": 81,
+      "turnover_pct": 1.27,
+      "absence_pct": 2.01
+    },
+    "departments": [
+      {
+        "department": "Data",
+        "opening_headcount": 22,
+        "hires": 3,
+        "exits": 0,
+        "scheduled_days": 484,
+        "absence_days": 9,
+        "closing_headcount": 25,
+        "turnover_pct": 0.0,
+        "absence_pct": 1.86
+      },
+      {
+        "department": "Engineering",
+        "opening_headcount": 44,
+        "hires": 1,
+        "exits": 1,
+        "scheduled_days": 968,
+        "absence_days": 18,
+        "closing_headcount": 44,
+        "turnover_pct": 2.27,
+        "absence_pct": 1.86
+      },
+      {
+        "department": "People",
+        "opening_headcount": 11,
+        "hires": 1,
+        "exits": 0,
+        "scheduled_days": 242,
+        "absence_days": 7,
+        "closing_headcount": 12,
+        "turnover_pct": 0.0,
+        "absence_pct": 2.89
+      }
+    ]
+  }
+]
